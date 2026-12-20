@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">网页翻译</string>
+    <string name="url_hint">输入网址或搜索关键词…</string>
+    <string name="btn_translate">翻译</string>
+    <string name="btn_restore">原文</string>
+    <string name="btn_bilingual">双语</string>
+    <string name="btn_replace">仅译文</string>
+    <string name="btn_settings">设置</string>
+    <string name="btn_go">前往</string>
+    <string name="settings_title">翻译设置</string>
+    <string name="engine_label">翻译引擎</string>
+    <string name="engine_mymemory">免费在线翻译（MyMemory，开箱即用）</string>
+    <string name="engine_google_proxy">Google 整页代理翻译（免配置、整页加载）</string>
+    <string name="engine_openai">自定义 OpenAI 兼容 API（高质量/大模型）</string>
+    <string name="api_url_hint">API Base URL（如 https://api.openai.com/v1）</string>
+    <string name="api_key_hint">API Key</string>
+    <string name="api_model_hint">模型名称（如 gpt-4o-mini / deepseek-chat）</string>
+    <string name="auto_translate_label">打开网页后自动翻译</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="clear_cache">清空翻译缓存</string>
+</resources>
